@@ -13,6 +13,7 @@ On the "master" branch we will have a stable version of our code base. On the "d
 8. Click on create new merge request
 9. Select the source branch - that is the branch you just pushed so BRANCH-WITH-FUNCTIONAL-NAME and set the target branch to "develop" e.g. 
 10. then create the merge request and ask a team member to review your changes and then merge it
+11. Update every Wednsday.
 
 
 Once a week we test the develop branch altogether. If everything seems to be stable we create a merge where we merge the develop branch into the master branch
