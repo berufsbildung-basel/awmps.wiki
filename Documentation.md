@@ -1,30 +1,43 @@
 # **AWMPS summary**
-### Business req:
+### Business requirements:
 Monitoring plants
+
 Automated Watering
+
 Sensors
+
 UI, UX
 
 
 ### Parameters need to measure:
 Sunlight
+
 Humidity
+
 Flow rate
+
 Nutrition
+
 (more to be added soon)
 
-Extra functionality:
+
+### Extra functionality:
 Plattform compatibility
+
 Phone notifications
 
 ***
 
 
-Things to prepare:
+### Things to prepare:
 Raspberry Pi Pico W 2022 Microcontroller
+
 Trello Board
+
 Adobe/Office Security
+
 Hardware
+
 Web Server
 
 
