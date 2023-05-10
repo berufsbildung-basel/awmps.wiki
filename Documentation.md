@@ -6,8 +6,6 @@ Automated Watering
 
 Sensors
 
-UI, UX
-
 
 ### Parameters need to measure:
 Sunlight
@@ -16,7 +14,9 @@ Humidity
 
 Flow rate
 
-Nutrition
+Regenwahrscheinlichkeit
+
+Nahrung
 
 (more to be added soon)
 
@@ -32,9 +32,11 @@ Phone notifications
 ### Things to prepare:
 Raspberry Pi Pico W 2022 Microcontroller
 
-Trello Board
+UI, UX
 
-Adobe/Office Security
+Github Projects
+
+Adobe/Betrieb Sicherheit
 
 Hardware
 
