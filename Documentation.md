@@ -1,16 +1,17 @@
 # **AWMPS summary**
-### Business requirements:
-Monitoring plants
+### Geschäftliche Anforderungen:
+Überwachung von Pflanzen
 
-Automated Watering
+Automatische Bewässerung
 
-Sensors
+Sensoren
 
+Plattform-Kompatibilität
 
-### Parameters need to measure:
-Sunlight
+### Parameter, die gemessen werden müssen:
+Sonnenlicht
 
-Humidity
+Luftfeuchtigkeit
 
 Flow rate
 
@@ -18,18 +19,16 @@ Regenwahrscheinlichkeit
 
 Nahrung
 
-(more to be added soon)
+(weitere werden demnächst hinzugefügt)
 
 
-### Extra functionality:
-Plattform compatibility
-
-Phone notifications
+### Zusätzliche Funktionalität:
+Telefon-Benachrichtigungen
 
 ***
 
 
-### Things to prepare:
+### Dinge zum Vorbereiten:
 Raspberry Pi Pico W 2022 Microcontroller
 
 UI, UX
