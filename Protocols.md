@@ -84,5 +84,9 @@ Mehrsprachig
 
 Sitzungen aufsetzen
 
+Slack channel erstellen
+
+Use Case Diagram erstellen
+
 
 
