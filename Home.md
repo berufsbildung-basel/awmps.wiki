@@ -1,3 +1,3 @@
-Welcome to the Automated Watering and Monitoring for Plants (AWMPS) wiki!
+Welcome to the Automated Watering and Monitoring Plants System (AWMPS) wiki!
 
 
