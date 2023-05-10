@@ -4,4 +4,4 @@
 Dienstag **|** 8:30 - 9:15
 
 ### Teilnehmer: 
-Dominique Jäggi **-|-** Clelia Meneghin **-|-** Tristan Thomas **-|-** Sino Kholkhojaev **-|-** Martin Stoyanov
+Dominique Jäggi **|** Clelia Meneghin **|** Tristan Thomas **|** Sino Kholkhojaev **|** Martin Stoyanov
