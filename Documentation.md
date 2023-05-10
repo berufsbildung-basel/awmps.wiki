@@ -13,7 +13,7 @@ Sonnenlicht
 
 Luftfeuchtigkeit
 
-Flow rate
+Fliess Tempo
 
 Regenwahrscheinlichkeit
 
