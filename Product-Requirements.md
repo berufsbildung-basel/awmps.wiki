@@ -15,6 +15,9 @@ https://miro.com/welcomeonboard/THo5QVhyQ1ZyOVRkSDBsZHpmVWFBemQwNm9lU08zMDZZV3dT
 | UC6 | Temperaturen anzeigen | Als Benutzer brauche ich eine Temperaturen Anzeige damit ich sehen kann wie die Temperaturen im Pflanzen Topf aussehen. | To Do |
 | UC7 | Sonnenlicht Werte anzeigen | Als Benutzer brauche ich eine Übersicht auf die Sonnenlicht Werte auf der Benutzeroberfläche um zu Prüfen, dass gerade genug Sonneneinstrahlung auf die Pflanzen einwirkt. | To Do |
 | UC8 | Benachrichtigungen | Als Benutzer rauche ich Benachrichtigungen um mich zum Status der Pflanzen aufmerksam zu machen. | To Do |
+| UC9 | Regeln fürs Giessen | Als Benutzer kann ich verschiedene Regeln individueller Pflanzen abhängig vom Wetter, Temperatur oder Sonneneinstrahlung betrachten. | To Do |
+
+
 | UC9 (Admin) | Bearbeitung von Pflanzen | Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um die Informationen der Pflanzen anzupassen auf der Benutzeroberfläche. | To Do | 
 | UC10 (Admin) | Entfernung von Pflanzen |Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um Pflanzen zu entfernen auf der Benutzeroberfläche. | To Do |
 | UC11 (Admin) | Hinzufügen von Pflanzen | Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um Pflanzen auf der Benutzeroberfläche hinzuzufügen. | To Do | Als Benutzer rauche ich Benachrichtigungen um mich zum Status der Pflanzen aufmerksam zu machen. | To Do |
