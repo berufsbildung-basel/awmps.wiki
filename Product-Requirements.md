@@ -19,3 +19,5 @@ https://miro.com/welcomeonboard/THo5QVhyQ1ZyOVRkSDBsZHpmVWFBemQwNm9lU08zMDZZV3dT
 | UC10 (Admin) | Bearbeitung von Pflanzen | Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um die Informationen der Pflanzen anzupassen auf der Benutzeroberfläche. | To Do | 
 | UC11 (Admin) | Entfernung von Pflanzen |Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um Pflanzen zu entfernen auf der Benutzeroberfläche. | To Do |
 | UC12 (Admin) | Hinzufügen von Pflanzen | Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um Pflanzen auf der Benutzeroberfläche hinzuzufügen. | To Do | Als Benutzer rauche ich Benachrichtigungen um mich zum Status der Pflanzen aufmerksam zu machen. | To Do |
+| UC13 (Admin) | Rollen erstellen | Als Admin kann ich verschiedenen Nutzern verschiede Rollen zuteilen und somit auch verschiedenes Freigaberecht geben. | To Do |
+| UC14 (Admin) | Regeln anpassen | Als Admin habe ich Zugriff die Regeln der individuellen Pflanzen anzupassen und zu Bearbeiten. | To Do |
