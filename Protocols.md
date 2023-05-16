@@ -125,7 +125,7 @@ Admin use  case:
 
 ### Diskussionen:
 
-Haben dem Kunden das Use Case Diagram vorgestellt, haben den Unterschied zwischen den Farben gezeigt der MVPs (also prioritäts Kästen) die die Interaktionen die benötigt werden und den anderen Kästen welche auch zu tun sind aber keine Priorität haben.
+Haben dem Kunden das Use Case Diagram vorgestellt, haben den Unterschied zwischen den Farben weiss und Blau gezeigt. Haben die MVP Kästen (also prioritäts Kästen) die die Interaktionen die benötigt werden und den anderen Kästen welche auch zu tun sind aber keine Priorität haben.
 
 Haben dem Kunden das Login vorgestellt und erklärt, dass es einen normalen User und einen Admin gibt. User kann login verwenden Die Pflanzen giessen auf der Benutzeroberfläche, Status der Pflanzentöpfe überprüfen und Sonnenlicht werte betrachten.
 
