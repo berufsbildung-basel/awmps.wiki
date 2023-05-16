@@ -8,3 +8,4 @@ https://miro.com/welcomeonboard/THo5QVhyQ1ZyOVRkSDBsZHpmVWFBemQwNm9lU08zMDZZV3dT
 | UseCaseNr | Titel | Beschreibung | Status |
 | --- | --- | --- | --- |
 | UC1 | Login | Als Benutzer muss ich ein Login besitzen damit nur ich Zugriff auf die Applikation habe damit andere nicht unbefugt Zugriff haben. |
+| UC2 | Giessen der Pflanzen | Als Benutzer muss ich die Pflanzen manuell oder automatisch giessen indem ich dies in dem UI die Option giessen wähle. |
