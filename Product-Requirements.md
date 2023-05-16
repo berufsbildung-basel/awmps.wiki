@@ -20,4 +20,4 @@ https://miro.com/welcomeonboard/THo5QVhyQ1ZyOVRkSDBsZHpmVWFBemQwNm9lU08zMDZZV3dT
 | UC11 (Admin) | Entfernung von Pflanzen |Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um Pflanzen zu entfernen auf der Benutzeroberfläche. | To Do |
 | UC12 (Admin) | Hinzufügen von Pflanzen | Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um Pflanzen auf der Benutzeroberfläche hinzuzufügen. | To Do | Als Benutzer rauche ich Benachrichtigungen um mich zum Status der Pflanzen aufmerksam zu machen. | To Do |
 | UC13 (Admin) | Rollen erstellen | Als Admin kann ich verschiedenen Nutzern verschiede Rollen zuteilen und somit auch verschiedene Freigaberechte geben. | To Do |
-| UC14 (System) | Regeln fürs Giessen | Das System erkennt welche Pflanze im Topf ist und erstellt eine Liste der regeln und kann diese auch ändern abhängig vom Wetter. | To Do |
+| UC14 (System) | Regeln fürs Giessen (Erstellen und Anpassen) | Das System erkennt welche Pflanze im Topf ist und erstellt eine Liste der regeln und kann diese auch ändern abhängig vom Wetter. | To Do |
