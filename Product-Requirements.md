@@ -8,7 +8,7 @@ https://miro.com/welcomeonboard/THo5QVhyQ1ZyOVRkSDBsZHpmVWFBemQwNm9lU08zMDZZV3dT
 | UseCaseNr | Titel | Beschreibung | Status |
 | --- | --- | --- | --- |
 | UC1 | Login | Als Benutzer muss ich ein Login besitzen damit nur ich Zugriff auf die Applikation habe damit andere nicht unbefugt Zugriff haben. | To Do |
-| UC2 | Giessen der Pflanzen | Als Benutzer muss ich die Pflanzen manuell oder automatisch giessen indem ich dies in dem UI die Option giessen wähle. |
+| UC2 | Giessen der Pflanzen | Als Benutzer muss ich die Pflanzen manuell oder automatisch giessen indem ich dies in dem UI die Option giessen wähle. | To Do |
 | UC3 | Status der Pflanzentöpfe | Als Benutzer muss ich den Status der Pflanzentöpfe auf der Benutzeroberfläche überprüfen um sicher zu gehen, dass die Pflanzen gut wachsen oder etwas benötigen. | To Do |
 | UC4 | Mehrsprachigkeit | Als Benutzer brauche ich Mehrsprachigkeit um ein Verständnis für die Informationen zu haben auf der Benutzeroberfläche. | To Do |
 | UC5 | Giessen spezifischer Pflanzen | Als Benutzer muss ich Optionen haben um individuell spezifische Pflanzen zu giessen und Optionen auf der Benutzeroberfläche zu haben. | To Do |
