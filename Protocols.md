@@ -198,7 +198,6 @@ Use case diagram vorzeigen
 
 Objective Relations Diagram
 
-Objective 
 ### Entscheidungen:
 
 ### Notizen:
