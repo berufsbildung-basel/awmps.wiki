@@ -169,4 +169,29 @@ Add Projekt Planning in visualising it.
 Use Case Diagram updaten
 
 
+***
 
+***
+
+## Sitzung 4 für das Automated Watering and Monitoring Plants System (AWMPS)
+Datum, Zeit: 22/5/2023, 8:30
+
+Ort:         Blausee , Peter-Merian, Basel
+
+Teilnehmer:  Dominique Jäggi, Clelia Meneghin, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov
+***
+### Themen:
+
+Use case diagram besprechen
+
+Informationen über Nahrung der Pflanze vom Kunden
+
+den ersten Design zeigen
+
+### Diskussionen:
+
+### Aktionspunkte:
+
+### Entscheidungen:
+
+### Notizen:
