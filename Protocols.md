@@ -192,6 +192,13 @@ den ersten Design zeigen
 
 ### Aktionspunkte:
 
+Mock ups von Main page und Login vorzeigen
+
+Use case diagram vorzeigen
+
+Objective Relations Diagram
+
+Objective 
 ### Entscheidungen:
 
 ### Notizen:
