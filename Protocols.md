@@ -178,7 +178,7 @@ Datum, Zeit: 22/5/2023, 8:30
 
 Ort:         Blausee , Peter-Merian, Basel
 
-Teilnehmer:  Dominique Jäggi, Clelia Meneghin, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov
+Teilnehmer:  Dominique Jäggi, Clelia Meneghin, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov, Chris Bohnert
 ***
 ### Themen:
 
@@ -247,3 +247,20 @@ Wir haben über Offerten geredet und sollten fähig sein dem Kunden alles anzubi
 Wir sollten drüber nachdenken was wir in der objektiven Relations schreiben und sollten ins Detail gehen.
 
 Sicherheitslogik und der rest der objektiven Beziehungen sollten individuell einzeln im Detail erklärt werden.
+
+## Sitzung 5 für das Automated Watering and Monitoring Plants System (AWMPS)
+Datum, Zeit: 30/5/2023, 8:30
+
+Ort:         Blausee , Peter-Merian, Basel
+
+Teilnehmer:  Dominique Jäggi, Clelia Meneghin, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov, Chris Bohnert
+***
+### Themen:
+
+### Diskussionen:
+
+### Aktionspunkte:
+
+### Entscheidungen:
+
+### Notizen:
