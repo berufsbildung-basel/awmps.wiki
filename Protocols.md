@@ -186,9 +186,31 @@ Use case diagram besprechen
 
 Informationen über Nahrung der Pflanze vom Kunden
 
-den ersten Design zeigen
+den ersten Mockups zeigen
 
 ### Diskussionen:
+
+Als erstes hatten wir das Use Case Diagramm besprochen, was Aktualisiert und hinzugefügt wurde.
+
+Der Kunde hat Informationen geliefert welche Nährwerte für die Pflanzen nötig sind (Kalk, Hummus, Ph-wert, Phosphor, Stickstoff, Salz).
+
+Haben die mockups fürs login besprochen. Der Kunde hat für Vor und Nachteile gefragt über die verschiedenen Designs.
+
+Haben über Benutzereinstellungen mit Anpassungen geredet.
+
+Haben dem Kunden das mockup für die Hauptseite gezeigt und über die Pflanzentöpfe gefragt.
+
+Der Kunde würde gerne die Pflanzentöpfe auf der Applikation sehen und wo sich wie viele Pflanzen befinden, wenn der Kunde auf eine Pflanze klickt sollte er die Informationen über die Pflanzen sehen können.
+
+Wir haben über Offerten geredet und, dass wir fähig sein sollen alles was wir dem künden präsentiert haben anzubieten.
+
+Objektive Relativität vorgestellt.
+
+Wir haben über objektive Relativität geredet und wieso ein Raspberry Pi und Server verbunden sein sollten.
+
+*Software und Hardware verbinden* und es dem Kunden später erklären.
+
+Datenbanken besprochen und ob verschiedene Datenbanken verwendet werden oder nicht.
 
 ### Aktionspunkte:
 
@@ -200,4 +222,28 @@ Objective Relations Diagram
 
 ### Entscheidungen:
 
+Was benutzen wir in den Pflanzentöpfen.
+
+Der Kunde hat entschieden die erste Option des Login mockups zu benutzen, da er kein unnötiges klicken mag.
+
+Benutzereinstellungen ins Use Case Diagramm hinzufügen.
+
+Im design sollte man fähig sein die Pflanzentöpfe zu sehen und in den Pflanzentöpfe soll man sehen können welche und wie viele Pflanzen drinnen sind. 
+
+Der Kunde soll auch die Option haben auf die Pflanzen drauf zu klicken und die Informationen der Bewässerung für die Pflanzen anzeigen zu lassen.
+
+Die Hauptseite muss aktualisiert werden.
+
+Der Kunde sollte fähig sein einen Pflanzentopf hinzuzufügen und anzugeben wie viele Pflanzen da reingehen.
+
 ### Notizen:
+
+Das Zweite login mockup würde nur benutzt werden falls es eine 2-schritt Verifikation gäbe (wie Okta)
+
+Alles Designs sollten gleich aussehen wie in der Mobilen Applikation sowie in der Desktop Applikation.
+
+Wir haben über Offerten geredet und sollten fähig sein dem Kunden alles anzubieten, was wir ihm präsentiert haben.
+
+Wir sollten drüber nachdenken was wir in der objektiven Relations schreiben und sollten ins Detail gehen.
+
+Sicherheitslogik und der rest der objektiven Beziehungen sollten individuell einzeln im Detail erklärt werden.
