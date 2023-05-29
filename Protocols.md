@@ -1,3 +1,6 @@
+<details>
+<summary>Sitzung 1</summary>
+
 ## Sitzung 1 für das Automated Watering and Monitoring Plants System (AWMPS)
 Datum, Zeit: 8/5/2023, 8:30
 
@@ -33,8 +36,9 @@ Gesundheit der Pflanzen
 
 Vor- und Nachteile der Verwendung einer Website oder App
 
-
-***
+</details>
+<details>
+<summary>Sitzung 2</summary>
 
 ## Sitzung 2 für das Automated Watering and Monitoring Plants System (AWMPS)
 Datum, Zeit: 9/5/2023, 13:30
@@ -88,8 +92,9 @@ Slack channel erstellen
 
 Use Case Diagram erstellen
 
-
-***
+</details>
+<details>
+<summary>Sitzung 3</summary>
 
 ## Sitzung 3 für das Automated Watering and Monitoring Plants System (AWMPS)
 Datum, Zeit: 16/5/2023, 8:30
@@ -169,9 +174,9 @@ Add Projekt Planning in visualising it.
 Use Case Diagram updaten
 
 
-***
-
-***
+</details>
+<details>
+<summary>Sitzung 4</summary>
 
 ## Sitzung 4 für das Automated Watering and Monitoring Plants System (AWMPS)
 Datum, Zeit: 22/5/2023, 8:30
@@ -248,6 +253,10 @@ Wir sollten drüber nachdenken was wir in der objektiven Relations schreiben und
 
 Sicherheitslogik und der rest der objektiven Beziehungen sollten individuell einzeln im Detail erklärt werden.
 
+</details>
+<details>
+<summary>Sitzung 5</summary>
+
 ## Sitzung 5 für das Automated Watering and Monitoring Plants System (AWMPS)
 Datum, Zeit: 30/5/2023, 8:30
 
@@ -256,6 +265,7 @@ Ort:         Blausee , Peter-Merian, Basel
 Teilnehmer:  Dominique Jäggi, Clelia Meneghin, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov, Chris Bohnert
 ***
 ### Themen:
+Git Verbesserungen
 
 ### Diskussionen:
 
@@ -264,3 +274,4 @@ Teilnehmer:  Dominique Jäggi, Clelia Meneghin, Tristan Thomas, Sino Kholkhojaev
 ### Entscheidungen:
 
 ### Notizen:
+</details>
