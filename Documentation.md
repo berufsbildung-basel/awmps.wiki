@@ -17,10 +17,19 @@ Fliess Tempo
 
 Regenwahrscheinlichkeit
 
-Nahrung
+Nährstoffe:
 
-(weitere werden demnächst hinzugefügt)
+Kalk
 
+Hummus
+
+PH-Wert
+
+Phosphor
+
+Stickstoff
+
+Salz
 
 ### Zusätzliche Funktionalität:
 Telefon-Benachrichtigungen
