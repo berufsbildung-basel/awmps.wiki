@@ -1,5 +1,22 @@
 # Use Case Diagram
 
+TEST
+
+```mermaid
+graph LR;
+    A(User)-->B(Login);
+    A(User)-->C(Giessen_aller_Pflanzentopfen)-->CA(Giessen_aller_Pflanzen);
+    A(User)-->D(Giessen_spezifische_Pflanzentopfen)-->DA(Giessen_spezifische_Pflanzen);
+    A(User)-->E(Status_von_Pflanzentopfen)-->EA(Temperatur_anzeigen)-->EB(Sonnenlicht_anzeigen)-->EC(Regenwahrscheinlichkeit_anzeigen)-->ED(Nährstoffe_anzeigen)-->EE{Kalk<br/>Hummus<br/>PH-Wert<br/>Phosphor<br/>Stickstoff<br/>Salz}
+    Z(Administrator)-->F(Mehrsprachig)-->FE{Deutsch<br/>Englisch<br/>Französisch}
+    Z(Administrator)-..->A(User)
+    
+
+
+linkStyle default stroke:white
+
+```
+
 ![use_case_diagram](https://github.com/berufsbildung-basel/awmps/assets/132879041/befb039d-ff0b-4106-bc81-4c7f4653ae97)
 
 Miro Board:
