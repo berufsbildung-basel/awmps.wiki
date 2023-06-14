@@ -245,11 +245,11 @@ Der Kunde sollte fähig sein einen Pflanzentopf hinzuzufügen und anzugeben wie 
 
 Das Zweite login mockup würde nur benutzt werden falls es eine 2-schritt Verifikation gäbe (wie Okta)
 
-Alles Designs sollten gleich aussehen wie in der Mobilen Applikation sowie in der Desktop Applikation.
+Alle Designs sollten gleich aussehen wie in der Mobilen Applikation sowie in der Desktop Applikation.
 
 Wir haben über Offerten geredet und sollten fähig sein dem Kunden alles anzubieten, was wir ihm präsentiert haben.
 
-Wir sollten drüber nachdenken was wir in der objektiven Relations schreiben und sollten ins Detail gehen.
+Wir sollten drüber nachdenken was wir in der objektiven Beziehungen schreiben und sollten ins Detail gehen.
 
 Sicherheitslogik und der rest der objektiven Beziehungen sollten individuell einzeln im Detail erklärt werden.
 
@@ -258,7 +258,7 @@ Sicherheitslogik und der rest der objektiven Beziehungen sollten individuell ein
 <summary>Sitzung 5</summary>
 
 ## Sitzung 5 für das Automated Watering and Monitoring Plants System (AWMPS)
-Datum, Zeit: 30/5/2023, 8:30
+Datum, Zeit: 20/6/2023, 8:30
 
 Ort:         Blausee , Peter-Merian, Basel
 
