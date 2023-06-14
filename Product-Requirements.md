@@ -10,6 +10,7 @@ graph LR;
     A(User)-->E(Status_von_Pflanzentopfen)-->EA(Temperatur_anzeigen)-->EB(Sonnenlicht_anzeigen)-->EC(Regenwahrscheinlichkeit_anzeigen)-->ED(Nährstoffe_anzeigen)-->EE{Kalk<br/>Hummus<br/>PH-Wert<br/>Phosphor<br/>Stickstoff<br/>Salz}
     Z(Administrator)-->F(Mehrsprachig)-->FE{Deutsch<br/>Englisch<br/>Französisch}
     Z(Administrator)-..->A(User)
+
     
 
 
@@ -17,15 +18,14 @@ linkStyle default stroke:white
 
 ```
 
-![use_case_diagram](https://github.com/berufsbildung-basel/awmps/assets/132879041/befb039d-ff0b-4106-bc81-4c7f4653ae97)
+![use_case_diagram](https://github.com/berufsbildung-basel/awmps/assets/132879041/c262c495-5914-4d00-a78c-5ded4fc6fdcf)
 
-Miro Board:
-https://miro.com/welcomeonboard/THo5QVhyQ1ZyOVRkSDBsZHpmVWFBemQwNm9lU08zMDZZV3dTWFUyejl5bDRyNW9VbWVBRW1nOGlHYk9XUHFNNXwzNDU4NzY0NTMzNTEyMTA4MTcyfDI=?share_link_id=890950798798
 
 | UseCaseNr | Titel | Beschreibung | Status |
 | --- | --- | --- | --- |
 | UC1 | Login | Als Benutzer muss ich ein Login besitzen damit nur ich Zugriff auf die Applikation habe damit andere nicht unbefugt Zugriff haben. | To Do |
-| UC2 | Giessen der Pflanzen | Als Benutzer muss ich die Pflanzen manuell oder automatisch giessen indem ich dies in dem UI die Option giessen wähle. | To Do |
+| UC2 | Giessen aller Topfen | Als Benutzer muss ich die Pflanzen manuell oder automatisch giessen indem ich dies in dem UI die Option giessen wähle. | To Do |
+| UC2.1 | Giessen aller Pflanzen | Als Benutzer muss ich die Pflanzen manuell oder automatisch giessen indem ich dies in dem UI die Option giessen wähle. | To Do |
 | UC3 | Status der Pflanzentöpfe | Als Benutzer muss ich den Status der Pflanzentöpfe auf der Benutzeroberfläche überprüfen um sicher zu gehen, dass die Pflanzen gut wachsen oder etwas benötigen. | To Do |
 | UC4 | Mehrsprachigkeit | Als Benutzer brauche ich Mehrsprachigkeit um ein Verständnis für die Informationen zu haben auf der Benutzeroberfläche. | To Do |
 | UC5 | Giessen spezifischer Pflanzen | Als Benutzer muss ich Optionen haben um individuell spezifische Pflanzen zu giessen und Optionen auf der Benutzeroberfläche zu haben. | To Do |
