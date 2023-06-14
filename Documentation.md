@@ -1,12 +1,18 @@
 # **AWMPS summary**
 ### Geschäftliche Anforderungen:
-Überwachung von Pflanzen
+Überwachung von Töpfe -> Pflanzen
 
-Automatische Bewässerung
+(Automatische) Bewässerung von (spezifische) Töpfe -> Pflanzen
+
+Bearbeitung, Entfernung, Hinzufügung von Töpfe -> Pflanzen
+
+Plattform-Kompatibilität -> Desktop, Handy
+
+Mehrsprachig -> Englisch, Deutsch, Französisch
 
 Sensoren
 
-Plattform-Kompatibilität
+Regeln
 
 ### Parameter, die gemessen werden müssen:
 Sonnenlicht
@@ -32,7 +38,13 @@ Stickstoff
 Salz
 
 ### Zusätzliche Funktionalität:
+Benutzereinstellungen
+
 Telefon-Benachrichtigungen
+
+Konto hinzufügen
+
+Rollen hinzufügen
 
 ***
 
