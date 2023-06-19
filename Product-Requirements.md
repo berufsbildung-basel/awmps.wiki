@@ -1,41 +1,23 @@
 # Use Case Diagram
 
-TEST
-
-```mermaid
-graph LR;
-    A(User)-->B(Login);
-    A(User)-->C(Giessen_aller_Pflanzentopfen)-->CA(Giessen_aller_Pflanzen);
-    A(User)-->D(Giessen_spezifische_Pflanzentopfen)-->DA(Giessen_spezifische_Pflanzen);
-    A(User)-->E(Status_von_Pflanzentopfen)-->EA(Temperatur_anzeigen)-->EB(Sonnenlicht_anzeigen)-->EC(Regenwahrscheinlichkeit_anzeigen)-->ED(Nährstoffe_anzeigen)-->EE{Kalk<br/>Hummus<br/>PH-Wert<br/>Phosphor<br/>Stickstoff<br/>Salz}
-    Z(Administrator)-->F(Mehrsprachig)-->FE{Deutsch<br/>Englisch<br/>Französisch}
-    Z(Administrator)-..->A(User)
-
-    
-
-
-linkStyle default stroke:white
-
-```
-
 ![use_case_diagram](https://github.com/berufsbildung-basel/awmps/assets/132879041/c262c495-5914-4d00-a78c-5ded4fc6fdcf)
 
-
-| UseCaseNr | Titel | Beschreibung | Status |
-| --- | --- | --- | --- |
-| UC1 | Login | Als Benutzer muss ich ein Login besitzen damit nur ich Zugriff auf die Applikation habe damit andere nicht unbefugt Zugriff haben. | To Do |
-| UC2 | Giessen aller Topfen | Als Benutzer muss ich die Pflanzen manuell oder automatisch giessen indem ich dies in dem UI die Option giessen wähle. | To Do |
-| UC2.1 | Giessen aller Pflanzen | Als Benutzer muss ich die Pflanzen manuell oder automatisch giessen indem ich dies in dem UI die Option giessen wähle. | To Do |
-| UC3 | Status der Pflanzentöpfe | Als Benutzer muss ich den Status der Pflanzentöpfe auf der Benutzeroberfläche überprüfen um sicher zu gehen, dass die Pflanzen gut wachsen oder etwas benötigen. | To Do |
-| UC4 | Mehrsprachigkeit | Als Benutzer brauche ich Mehrsprachigkeit um ein Verständnis für die Informationen zu haben auf der Benutzeroberfläche. | To Do |
-| UC5 | Giessen spezifischer Pflanzen | Als Benutzer muss ich Optionen haben um individuell spezifische Pflanzen zu giessen und Optionen auf der Benutzeroberfläche zu haben. | To Do |
-| UC6 | Temperaturen anzeigen | Als Benutzer brauche ich eine Temperaturen Anzeige damit ich sehen kann wie die Temperaturen im Pflanzen Topf aussehen. | To Do |
-| UC7 | Sonnenlicht Werte anzeigen | Als Benutzer brauche ich eine Übersicht auf die Sonnenlicht Werte auf der Benutzeroberfläche um zu Prüfen, dass gerade genug Sonneneinstrahlung auf die Pflanzen einwirkt. | To Do |
-| UC8 | Benachrichtigungen | Als Benutzer rauche ich Benachrichtigungen um mich zum Status der Pflanzen aufmerksam zu machen. | To Do |
-| UC9 | Regeln fürs Giessen | Als Benutzer kann ich verschiedene Regeln individueller Pflanzen abhängig vom Wetter, Temperatur oder Sonneneinstrahlung betrachten. | To Do |
-| UC10 (Admin) | Bearbeitung von Pflanzen | Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um die Informationen der Pflanzen anzupassen auf der Benutzeroberfläche. | To Do | 
-| UC11 (Admin) | Entfernung von Pflanzen |Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um Pflanzen zu entfernen auf der Benutzeroberfläche. | To Do |
-| UC12 (Admin) | Hinzufügen von Pflanzen | Als Admin habe ich Zugriff auf Bearbeitungsberechtigungen um Pflanzen auf der Benutzeroberfläche hinzuzufügen. | To Do | Als Benutzer rauche ich Benachrichtigungen um mich zum Status der Pflanzen aufmerksam zu machen. | To Do |
-| UC13 (Admin) | Rollen erstellen | Als Admin kann ich verschiedenen Nutzern verschiedene Rollen zuteilen und somit auch verschiedene Freigaberechte geben. | To Do |
-| UC14 (Admn) | Benutzer hinzufügen | Als Admin habe ich die Fähigkeit weitere Nutzer auf der Applikation hinzuzufügen. | To Do |
-| UC15 (System) | Regeln fürs Giessen (Erstellen und Anpassen) | Das System erkennt welche Pflanze im Topf ist und erstellt eine Liste der regeln und kann diese auch ändern abhängig vom Wetter. | To Do |
+| UC1 | Benutzereinstellungen | Es ermöglichen dem Benutzer, seine Anmeldedaten festzulegen und Sicherheits- sowie Personalisierungsoptionen zu konfigurieren. | <ul><li> [ ] </li></ul> |
+| UC2 | Benachrichtigungen | Ermöglicht dem Benutzer Benachrichtigungen zu erhalten. | <ul><li> [ ] </li></ul> |
+| UC3 | Login | Als Benutzer muss ich ein Login besitzen damit nur ich Zugriff auf die Applikation habe damit andere nicht unbefugt Zugriff haben. | <ul><li> [ ] </li></ul> |
+| UC4.1 | Giessen aller Topfen | Ermöglicht den Benutzer alle Topfen zu giessen | <ul><li> [ ] </li></ul> |
+| UC4.2 | Giessen spezifische Topfen | Ermöglicht den Benutzer spezifische Topfen zu giessen | <ul><li> [ ] </li></ul> |
+| UC5.1 | Giessen aller Pflanzen | Ermöglicht den Benutzer alle Pflanzen zu giessen | <ul><li> [ ] </li></ul> |
+| UC5.2 | Giessen spezifische Pflanzen | Ermöglicht den Benutzer spezifische Pflanzen zu giessen | <ul><li> [ ] </li></ul> |
+| UC6 | Status von Pflanzentopfen | Ermöglicht den Benutzer den Status wie z.B Temperatur der Pflanzentopfen anzuschauen. | <ul><li> [ ] </li></ul> |
+| UC7 | Mehrsprachig | Die Möglichkeit der Webseite in Englisch, Deutsch und Französisch anzuschauen. | <ul><li> [ ] </li></ul> | 
+| UC8.1 | Bearbeitung von Pflanzentopfen | Ermöglicht die Bearbeitung eines Pflanzentopfes | <ul><li> [ ] </li></ul> |
+| UC8.2 | Entfernung von Pflanzentopfen | Ermöglicht die Entfernung eines Pflanzentopfes | <ul><li> [ ] </li></ul> |
+| UC8.3 | Hinzufügen von Pflanzentopfen |  Ermöglicht das Hinzufügen eines Pflanzentopfes | <ul><li> [ ] </li></ul> |
+| UC9.1 | Bearbeitung von Pflanzen | Ermöglicht die Bearbeitung eines Pflanzes | <ul><li> [ ] </li></ul> |
+| UC9.2 | Entfernung von Pflanzen | Ermöglicht die Entfernung eines Pflanzes | <ul><li> [ ] </li></ul> |
+| UC9.3 | Hinzufügen von Pflanzen | Ermöglicht das Hinzufügen eines Pflanzes | <ul><li> [ ] </li></ul> |
+| UC10 | Konto hinzufügen | Ermöglicht das Hinzufügen von mehreren Konten | <ul><li> [ ] </li></ul> |
+| UC11 | Rollen erstellen | Als Admin kann ich verschiedenen Nutzern verschiedene Rollen zuteilen und somit auch verschiedene Freigaberechte geben. | <ul><li> [ ] </li></ul> |
+| UC12.1 | Regeln für Giessen | Das System erkennt welche Pflanze im Topf ist und erstellt eine Liste der regeln und kann diese auch ändern abhängig vom Wetter. | <ul><li> [ ] </li></ul> |
+| UC12.2 | Regeln anpassen können | Der Admin kann die Regeln für jede Pflanze ändern und anpassen. | <ul><li> [ ] </li></ul> |
