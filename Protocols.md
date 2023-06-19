@@ -265,6 +265,15 @@ Ort:         Blausee , Peter-Merian, Basel
 Teilnehmer:  Dominique Jäggi, Clelia Meneghin, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov, Chris Bohnert
 ***
 ### Themen:
+
+Verbessertes Use Case Diagramm zeigen.
+
+Verbessertes Mockup
+
+Design mit Darstellung von Anzahl Pflanzen in Töpfen
+
+Git Verbesserungen/Aktualisierungen 
+
 Git Verbesserungen
 
 ### Diskussionen:
