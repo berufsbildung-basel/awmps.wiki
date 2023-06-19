@@ -1,4 +1,4 @@
-# **AWMPS summary**
+# **AWMPS Zusammenfassung**
 ### Geschäftliche Anforderungen:
 Überwachung von Töpfe -> Pflanzen
 
