@@ -274,8 +274,6 @@ Design mit Darstellung von Anzahl Pflanzen in Töpfen
 
 Git Verbesserungen/Aktualisierungen 
 
-Git Verbesserungen
-
 ### Diskussionen:
 
 ### Aktionspunkte:
