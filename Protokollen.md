@@ -268,11 +268,11 @@ Teilnehmer:  Dominique Jäggi, Clelia Meneghin, Tristan Thomas, Sino Kholkhojaev
 
 Verbessertes Use Case Diagramm zeigen.
 
-Verbessertes Mockup
+Git Verbesserungen/Aktualisierungen
 
-Design mit Darstellung von Anzahl Pflanzen in Töpfen
+Budget über Sensoren und Hardware besprechen.
 
-Git Verbesserungen/Aktualisierungen 
+Teil der Offerte besprechen.
 
 ### Diskussionen:
 
