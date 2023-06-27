@@ -272,6 +272,8 @@ Git Verbesserungen/Aktualisierungen
 
 Teil der Offerte besprechen.
 
+Verbessertes Mockup zeigen
+
 ### Diskussionen:
 
 ### Aktionspunkte:
