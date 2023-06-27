@@ -270,8 +270,6 @@ Verbessertes Use Case Diagramm zeigen.
 
 Git Verbesserungen/Aktualisierungen
 
-Budget über Sensoren und Hardware besprechen.
-
 Teil der Offerte besprechen.
 
 ### Diskussionen:
