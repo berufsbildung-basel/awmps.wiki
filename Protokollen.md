@@ -258,7 +258,7 @@ Sicherheitslogik und der rest der objektiven Beziehungen sollten individuell ein
 <summary>Sitzung 5</summary>
 
 ## Sitzung 5 für das Automated Watering and Monitoring Plants System (AWMPS)
-Datum, Zeit: 20/6/2023, 8:30
+Datum, Zeit: 27/6/2023, 8:30
 
 Ort:         Blausee , Peter-Merian, Basel
 
