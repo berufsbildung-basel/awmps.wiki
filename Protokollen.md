@@ -270,15 +270,24 @@ Verbessertes Use Case Diagramm zeigen.
 
 Git Verbesserungen/Aktualisierungen
 
-Teil der Offerte besprechen.
+Budget über Sensoren und Hardware besprechen.
 
-Verbessertes Mockup zeigen
+Teil der Offerte besprechen.
 
 ### Diskussionen:
 
+Haben dem Kunden das Miro-Board mit dem Timetable geschickt und hat uns gesagt, dass er uns ab und zu auch Deadlines geben wird damit wir auch Zielgerichtet Ergebnisse bringen.
+
+Wir haben dem Kunden auch noch ein verbessertes Mockup für Mobile Geräte gezeigt. Die Unit soll in den Kreis rein und die Kreise sollen vergrössert werden. Kunde will, dass die Regenwahrscheinlichkeit gleich dargestellt wird wie der Style von der Temperatur Anzeige. Der Kunde fände es noch toll wenn die Temperatur in einem Icon dargestellt werden könnte, sowie für die Regenwahrscheinlichkeit. 
+
 ### Aktionspunkte:
+
+Konzept und Struktur für das Projektmanagement des Codes machen.
+Ein paar Sessions mit whiteboards machen zu markdowns etc.
 
 ### Entscheidungen:
 
 ### Notizen:
-</details>
+In der App kommen die wichtigen Sachen zuerst und die extras sind optional.
+Wir sollten generell mehr mit Icons arbeiten.
+Auf Vorschlag sollten wir eine State section und eine Action section haben in der App haben. Kunde hat als Vorschlag gebracht, dass man nach links und rechts scrollen kann und, dass die Pflanzen wir Karten aufeinander gestacked werden können. Check distance between plant and outlet. Note the distance between the water outlet and the plants.
