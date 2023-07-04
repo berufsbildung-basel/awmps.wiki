@@ -309,6 +309,7 @@ Verbesserten Mockup besprechen
 Luft und Bodenfeuchtigkeit anzeigen irgendwo separat
 Auf pflanze drücken > direkt Daten dazu sehen
 Allgemeine Daten wie Temperatur immer irgendwo z.B. ganz oben zeigen
+Icons statt Text
 
 ### Aktionspunkte:
 Kunde soll Farbenpalette mitbringen
@@ -317,10 +318,11 @@ Kunde soll Farbenpalette mitbringen
 Luft und Bodenfeuchtigkeit anzeigen irgendwo separat
 
 ### Notizen:
-Mache einen Header und Footer
+Mache einen "Header" und "Footer"
 Einen Back Knopf in header
 In Footer alles andere das in einem Menu stehen würde wie z.B. Settings oder Temperatur
 Oder 3 Punkte wie ein menu wo sich Users, Setting, Log out 
-Icons statt Text
+Icons statt Text benutzen
+Vielleicht History, "Past irrigations" oder ein Chart von Funktion
 
 </details>
