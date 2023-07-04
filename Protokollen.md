@@ -293,7 +293,7 @@ Wir sollten generell mehr mit Icons arbeiten.
 Auf Vorschlag sollten wir eine State section und eine Action section haben in der App haben. Kunde hat als Vorschlag gebracht, dass man nach links und rechts scrollen kann und, dass die Pflanzen wir Karten aufeinander gestacked werden können. Check distance between plant and outlet. Note the distance between the water outlet and the plants.
 </details>
 <details>
-<summary>Sitzung 5</summary>
+<summary>Sitzung 6</summary>
 
 ## Sitzung 6 für das Automated Watering and Monitoring Plants System (AWMPS)
 Datum, Zeit: 04/07/2023, 10:30
