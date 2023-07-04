@@ -303,13 +303,24 @@ Ort:         Blausee , Peter-Merian, Basel
 Teilnehmer:  Dominique Jäggi, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov, Chris Bohnert
 ***
 ### Themen:
+Verbesserten Mockup besprechen
 
 ### Diskussionen:
+Luft und Bodenfeuchtigkeit anzeigen irgendwo separat
+Auf pflanze drücken > direkt Daten dazu sehen
+Allgemeine Daten wie Temperatur immer irgendwo z.B. ganz oben zeigen
 
 ### Aktionspunkte:
+Kunde soll Farbenpalette mitbringen
 
 ### Entscheidungen:
+Luft und Bodenfeuchtigkeit anzeigen irgendwo separat
 
 ### Notizen:
+Mache einen Header und Footer
+Einen Back Knopf in header
+In Footer alles andere das in einem Menu stehen würde wie z.B. Settings oder Temperatur
+Oder 3 Punkte wie ein menu wo sich Users, Setting, Log out 
+Icons statt Text
 
 </details>
