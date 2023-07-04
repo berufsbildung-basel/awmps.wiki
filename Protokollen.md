@@ -291,3 +291,25 @@ Ein paar Sessions mit whiteboards machen zu markdowns etc.
 In der App kommen die wichtigen Sachen zuerst und die extras sind optional.
 Wir sollten generell mehr mit Icons arbeiten.
 Auf Vorschlag sollten wir eine State section und eine Action section haben in der App haben. Kunde hat als Vorschlag gebracht, dass man nach links und rechts scrollen kann und, dass die Pflanzen wir Karten aufeinander gestacked werden können. Check distance between plant and outlet. Note the distance between the water outlet and the plants.
+</details>
+<details>
+<summary>Sitzung 5</summary>
+
+## Sitzung 6 für das Automated Watering and Monitoring Plants System (AWMPS)
+Datum, Zeit: 04/07/2023, 10:30
+
+Ort:         Blausee , Peter-Merian, Basel
+
+Teilnehmer:  Dominique Jäggi, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov, Chris Bohnert
+***
+### Themen:
+
+### Diskussionen:
+
+### Aktionspunkte:
+
+### Entscheidungen:
+
+### Notizen:
+
+</details>
