@@ -326,3 +326,45 @@ Icons statt Text benutzen
 Vielleicht History, "Past irrigations" oder ein Chart von Funktion
 
 </details>
+<summary>Sitzung 7</summary>
+
+## Sitzung 7 für das Automated Watering and Monitoring Plants System (AWMPS)
+Datum, Zeit: 11/07/2023, 10:30
+
+Ort:         Blausee , Peter-Merian, Basel
+
+Teilnehmer:  Dominique Jäggi, Tristan Thomas, Sino Kholkhojaev, Martin Stoyanov, Chris Bohnert, Raul Nunez
+***
+### Themen:
+Besprechen welche Nährwerte nötig sind zu messen für die Pflanzen.
+Ausgebessertes Mockup vorzeigen.
+Fragen (wie nur bei ganzen topfen werte anzeigen und nicht jede pflanze individuell messen)
+
+### Diskussionen:
+
+Zuerst wurde über das Verbesserte Mockup mit dem Kunden gesprochen.
+Der Kunde würde gerne bei den Status der topfe keine Smileys haben.
+Der Kunde braucht keinen direkten Zugang zum User auf dem Home interface, besser gesagt der User kann in die Einstellungen verschoben werden.
+Home button sollte mit der Position des User Icons vertauscht werden und der user icon soll weggenommen werden.
+Die beiden Plätze in der Mitte sollen leer gelassen werden.
+
+Wir habe dem Kunden gesagt, dass wir nicht alle Parameter der Nährstoffe messen können, da wir keine Chemiker sind.
+Wir entscheiden, welche Parameter wir messen und welche wir nicht messen.
+
+Wir haben dem Kunden wurde gesagt, dass bestimmte Parameter chemische Reaktionen erfordern, um gemessen zu werden, also wurden einige Werte/Parameter gestrichen.
+Der Kunde möchte, dass jede Pflanze einzeln bewässert wird.
+
+### Aktionspunkte:
+
+Do research on watering each plant individually in one pot.
+If it does not work out find an alternative solution.
+Discuss with the customer in the next meeting about watering each plant individually.
+Do a session about how all the sensors work in this case.
+
+### Entscheidungen:
+
+### Notizen:
+
+Content Menü sollte oben links oder Rechts vom Interface sein, meisten mit drei Punkten.
+
+</details>
