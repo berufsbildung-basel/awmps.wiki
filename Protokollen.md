@@ -326,6 +326,7 @@ Icons statt Text benutzen
 Vielleicht History, "Past irrigations" oder ein Chart von Funktion
 
 </details>
+<details>
 <summary>Sitzung 7</summary>
 
 ## Sitzung 7 für das Automated Watering and Monitoring Plants System (AWMPS)
