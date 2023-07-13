@@ -369,3 +369,56 @@ Do a session about how all the sensors work in this case.
 Content Menü sollte oben links oder Rechts vom Interface sein, meisten mit drei Punkten.
 
 </details>
+<details>
+<summary>Sitzung 8</summary>
+
+## Sitzung 8 für das Automated Watering and Monitoring Plants System (AWMPS)
+Datum, Zeit: 13/07/2023, 14:30
+
+Ort:         Blausee , Peter-Merian, Basel
+
+Teilnehmer:  Dominique Jäggi, Sino Kholkhojaev, Martin Stoyanov
+***
+### Themen:
+Bewässerung der Pflanzen - die Möglichkeit
+
+### Diskussionen:
+Es soll bei jeder Pflanze Sensoren geben
+
+Es wird das Topf bewässert und nicht je eine Pflanze
+
+Das Topf wird gleich viel bewässert 
+
+Beispiel:
+```mermaid
+graph TD;
+Wasser-->split_4_way;
+split_4_way-->Flowsensor_1-->Valve_1-->1Pflanze_1+2;
+Valve_1-->1Pflanze_3+4;
+Valve_1-->1Pflanze_5+6;
+split_4_way-->Flowsensor_2-->Valve_2-->2Pflanze_1+2;
+Valve_2-->2Pflanze_3+4;
+Valve_2-->2Pflanze_5+6;
+split_4_way-->Flowsensor_3-->Valve_3-->3Pflanze_1+2;
+Valve_3-->3Pflanze_3+4;
+Valve_3-->3Pflanze_5+6;
+split_4_way-->Flowsensor_4-->Valve_4-->4Pflanze_1+2;
+Valve_4-->4Pflanze_3+4;
+```
+
+### Aktionspunkte:
+1 Testkit bestellen und tests führen, nach den Tests, je nach den Ergebnissen, entweder Sensoren für alle Pflanzen bestellen oder die Pflanzen gruppieren un Sensoren bestellen. 
+
+### Entscheidungen:
+4 Fliesssensoren
+
+4 Ventile
+
+Jede Pflanze hat eigene Sensoren
+
+1 Testkit bestellen und tests führen, nach den Tests, je nach den Ergebnissen, entweder Sensoren für alle Pflanzen bestellen oder die Pflanzen gruppieren un Sensoren bestellen
+
+### Notizen:
+
+
+</details>
