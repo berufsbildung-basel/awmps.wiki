@@ -422,6 +422,8 @@ Jede Pflanze hat eigene Sensoren
 
 
 </details>
+<details>
+<summary>Sitzung 9</summary>
 
 ## Sitzung 9 für das Automated Watering and Monitoring Plants System (AWMPS)
 Datum, Zeit: 08/08/2023,  8:30
