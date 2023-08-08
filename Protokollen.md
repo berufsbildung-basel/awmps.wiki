@@ -422,3 +422,47 @@ Jede Pflanze hat eigene Sensoren
 
 
 </details>
+
+## Sitzung 9 für das Automated Watering and Monitoring Plants System (AWMPS)
+Datum, Zeit: 08/08/2023,  8:30
+
+Ort:         Blausee , Peter-Merian, Basel
+
+Teilnehmer:  Dominique Jäggi, Sino Kholkhojaev, Martin Stoyanov, Tristan Thomas, Clelia Meneghin, Chris Bohnert
+***
+
+### Themen:
+
+Dokument Signatur
+Potentiell noch über das Proposal reden
+Meetings auf einen anderen Tag verschieben
+Kunden nochmals fragen wegen dem Farbschema
+
+### Diskussionen:
+
+Nachgefragt wegen dem proposal Hardware fehlt, deswegen konnte es noch nicht angenommen werden.
+Meetings müssen auf einen anderen Tag verschoben werden da wir am Dienstag und Mittwoch Schule haben.
+
+
+### Aktionspunkte:
+
+Die restliche Hardware muss im Proposal aufgelistet werden.
+Die Betriebskosten müssen angegeben werden.
+Gewisse Erinnerungsemails an den Kunden schicken.
+Die Zeitlinie ändern.
+Verantwortungen zuteilen zu gewissen aufgaben.
+Backlog muss nachgeführt werden.
+
+### Entscheidungen:
+
+### Notizen:
+
+Kunden fragen wegen des Zeitintervals.
+Erinnerungsemails an den Kunden schicken damit er auf dem Stand gehalten wird.
+CSS Variablen anschauen/ benutzen für die Website.
+Man kann mit nichts anfangen sofern die Offerte unterschrieben ist.
+Einige Hardware fehlt im Proposal.
+Betriebskosten fehlen.
+Mehr Produktivität beim gesamten Projekt.
+
+</details>
