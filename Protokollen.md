@@ -468,3 +468,33 @@ Betriebskosten fehlen.
 Mehr Produktivität beim gesamten Projekt.
 
 </details>
+<details>
+<summary>Sitzung 10</summary>
+
+## Sitzung 10 für das Automated Watering and Monitoring Plants System (AWMPS)
+Datum, Zeit: 17/08/2023,  9:00
+
+Ort:         Blausee , Peter-Merian, Basel
+
+Teilnehmer:  Dominique Jäggi, Sino Kholkhojaev, Martin Stoyanov, Tristan Thomas, Clelia Meneghin, Chris Bohnert
+***
+
+### Themen:
+
+Frage - Wie lange sollen die Daten der Sensoren gespeichert werden
+Frage - Werden wir ein Logo
+
+### Diskussionen:
+
+
+### Aktionspunkte:
+
+
+### Entscheidungen:
+Frage - Wie lange sollen die Daten der Sensoren gespeichert werden
+Antwort - 
+
+### Notizen:
+
+
+</details>
