@@ -460,11 +460,17 @@ Backlog muss nachgeführt werden.
 ### Notizen:
 
 Kunden fragen wegen des Zeitintervals.
+
 Erinnerungsemails an den Kunden schicken damit er auf dem Stand gehalten wird.
+
 CSS Variablen anschauen/ benutzen für die Website.
+
 Man kann mit nichts anfangen sofern die Offerte unterschrieben ist.
+
 Einige Hardware fehlt im Proposal.
+
 Betriebskosten fehlen.
+
 Mehr Produktivität beim gesamten Projekt.
 
 </details>
@@ -480,9 +486,11 @@ Teilnehmer:  Dominique Jäggi, Sino Kholkhojaev, Martin Stoyanov, Tristan Thomas
 ***
 
 ### Themen:
+Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, sollen wir das Logo einfach weglassen?
 
-Frage - Wie lange sollen die Daten der Sensoren gespeichert werden
-Frage - Werden wir ein Logo
+Frage - Wie oft sollen die Sensoren Informationen messen/zurückgeben
+
+Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates, Support, Hosting, Electricity Usage
 
 ### Diskussionen:
 
@@ -491,10 +499,25 @@ Frage - Werden wir ein Logo
 
 
 ### Entscheidungen:
-Frage - Wie lange sollen die Daten der Sensoren gespeichert werden
+Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, sollen wir das Logo einfach weglassen?
+
+Antwort - 
+
+Frage - Wie oft sollen die Sensoren Informationen messen/zurückgeben
+
 Antwort - 
 
 ### Notizen:
 
+- **1 Sekunde**
+- _Vorteile:_
+- Genauere Informationen zum aktuellen Zeitpunkt
+
+- _Nachteile:_
+- System kann überlastet werden und abstürzen
+- Nicht Notwendig jede Sekunde zu messen
+
+![Screenshot 2023-08-17 at 14 52 34](https://github.com/berufsbildung-basel/awmps/assets/132879041/13ab5ae9-bac1-44b5-b2ad-02429c704993)
+n
 
 </details>
