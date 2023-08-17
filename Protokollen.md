@@ -478,7 +478,7 @@ Mehr Produktivität beim gesamten Projekt.
 <summary>Sitzung 10</summary>
 
 ## Sitzung 10 für das Automated Watering and Monitoring Plants System (AWMPS)
-Datum, Zeit: 17/08/2023,  9:00
+Datum, Zeit: 24/08/2023,  9:00
 
 Ort:         Blausee , Peter-Merian, Basel
 
