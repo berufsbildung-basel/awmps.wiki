@@ -49,18 +49,4 @@ Rollen hinzufügen
 ***
 
 
-### Dinge zum Vorbereiten:
-Raspberry Pi Pico W 2022 Microcontroller
-
-UI, UX
-
-Github Projects
-
-Adobe/Betrieb Sicherheit
-
-Hardware
-
-Web Server
-
-
 ![tcq_triangle](https://user-images.githubusercontent.com/132879041/237062457-2937b0e9-c2a1-4a6d-9896-d539c74f97b0.png)
