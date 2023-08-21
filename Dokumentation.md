@@ -1,50 +1,39 @@
 # **AWMPS Zusammenfassung**
 ### Geschäftliche Anforderungen:
-Überwachung von Töpfe -> Pflanzen
+- Überwachung von Töpfe -> Pflanzen
 
-(Automatische) Bewässerung von (spezifische) Töpfe -> Pflanzen
+- (Automatische) Bewässerung von (spezifische) Töpfe -> Pflanzen
 
-Bearbeitung, Entfernung, Hinzufügung von Töpfe -> Pflanzen
+- Bearbeitung, Entfernung, Hinzufügung von Töpfe -> Pflanzen
 
-Plattform-Kompatibilität -> Desktop, Handy
+- Plattform-Kompatibilität -> Desktop, Handy
 
-Mehrsprachig -> Englisch, Deutsch, Französisch
+- Mehrsprachig -> Englisch, Deutsch, Französisch
 
-Sensoren
+- Sensoren
 
-Regeln
+- Regeln
+
+- Benutzereinstellungen
+
+- Rollen hinzufügen, bearbeiten und löschen
 
 ### Parameter, die gemessen werden müssen:
-Sonnenlicht
+- Sonnenlicht
 
-Luftfeuchtigkeit
+- Bodenfeuchtigkeit
 
-Fliess Tempo
+- Luftfeuchtigkeit
 
-Regenwahrscheinlichkeit
+- Fliess Tempo
 
-_**Nährstoffe**_:
+- Regenwahrscheinlichkeit
 
-Kalk
-
-Hummus
-
-PH-Wert
-
-Phosphor
-
-Stickstoff
-
-Salz
+- Temperatur
 
 ### Zusätzliche Funktionalität:
-Benutzereinstellungen
 
-Telefon-Benachrichtigungen
-
-Konto hinzufügen
-
-Rollen hinzufügen
+- Telefon-Benachrichtigungen
 
 ***
 
