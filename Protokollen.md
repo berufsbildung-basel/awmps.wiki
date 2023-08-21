@@ -486,9 +486,9 @@ Teilnehmer:  Dominique Jäggi, Sino Kholkhojaev, Martin Stoyanov, Tristan Thomas
 ***
 
 ### Themen:
-Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, sollen wir das Logo einfach weglassen?
+Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, soll das Logo weglassen werden?
 
-Frage - Wie oft sollen die Sensoren Informationen messen/zurückgeben
+Frage - Wie lange soll das scanning interval sein - (das Zeit zwischen 2 sensor scans)
 
 Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates, Support, Hosting, Electricity Usage
 
@@ -499,11 +499,11 @@ Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates,
 
 
 ### Entscheidungen:
-Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, sollen wir das Logo einfach weglassen?
+Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, soll das Logo weglassen werden?
 
 Antwort - 
 
-Frage - Wie oft sollen die Sensoren Informationen messen/zurückgeben
+Frage - Wie lange soll das scanning interval sein - (das Zeit zwischen 2 sensor scans)
 
 Antwort - 
 
