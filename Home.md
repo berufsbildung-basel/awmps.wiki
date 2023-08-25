@@ -14,7 +14,7 @@ Dominique Jäggi **|** Clelia Meneghin **|** Tristan Thomas **|** Sino Kholkhoja
 | Requirements Engineering Manager | Tristan | Sino | Martin |
 | Protocol | Martin | Tristan | Sino |
 
-### Projektaufteilung
+### Projektaufteilung:
 
 |  | Teil 1 | Teil 2 | Teil 3 | 
 | --- | --- | --- | --- |
