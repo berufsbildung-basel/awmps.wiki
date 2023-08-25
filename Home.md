@@ -1,10 +1,10 @@
 ## Willkommen im Wiki von dem Automated Watering and Monitoring Plants System (AWMPS)!
 ***
 ### Sitzungen: 
-Dienstag **|** 8:30 - 9:15
+Donnerstag **|** 9:00 - 9:45
 
 ### Teilnehmer: 
-Dominique Jäggi **|** Clelia Meneghin **|** Tristan Thomas **|** Sino Kholkhojaev **|** Martin Stoyanov
+Dominique Jäggi **|** Clelia Meneghin **|** Tristan Thomas **|** Sino Kholkhojaev **|** Martin Stoyanov **|** Chris Bohnert
 
 ### Rollen:
 
@@ -13,7 +13,6 @@ Dominique Jäggi **|** Clelia Meneghin **|** Tristan Thomas **|** Sino Kholkhoja
 | Project Manager | Sino | Martin | Tristan |
 | Requirements Engineering Manager | Tristan | Sino | Martin |
 | Protocol | Martin | Tristan | Sino |
-| Developer | gus | gus | gus |
 
 ### Projektaufteilung
 
