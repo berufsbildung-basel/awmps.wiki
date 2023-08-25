@@ -14,3 +14,11 @@ Dominique Jäggi **|** Clelia Meneghin **|** Tristan Thomas **|** Sino Kholkhoja
 | Requirements Engineering Manager | Tristan | Sino | Martin |
 | Protocol | Martin | Tristan | Sino |
 | Developer | gus | gus | gus |
+
+### Projektaufteilung
+
+|  | Teil 1 | Teil 2 | Teil 3 | 
+| --- | --- | --- | --- |
+| Wer? | Martin | Sino | Tristan |
+| Was? | "Loop" | APIs and HTTP | Front-End |
+| Wie? | Python | NodeJS | HTML, CSS, JS |
