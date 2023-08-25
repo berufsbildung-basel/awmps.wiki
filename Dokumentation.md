@@ -37,5 +37,4 @@
 
 ***
 
-
 ![tcq_triangle](https://user-images.githubusercontent.com/132879041/237062457-2937b0e9-c2a1-4a6d-9896-d539c74f97b0.png)
