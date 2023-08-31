@@ -40,6 +40,8 @@
 
 - [Temperatur und Luftfeuchtigkeit](https://www.distrelec.ch/en/humidity-and-temperature-sensor-elektronik-eeh210/p/30073044?trackQuery=cat-DNAV_PL_01030806&pos=5&origPos=5&origPageSize=50&track=true)
 
+- [Fliess Tempo](https://www.pi-shop.ch/g1-2-water-flow-sensor)
+
 ### Zusätzliche Funktionalität:
 
 - Telefon-Benachrichtigungen
