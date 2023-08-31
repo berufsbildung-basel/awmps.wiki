@@ -502,16 +502,12 @@ Aussage + Feedback - "Creation of Quotes"besprechen, falls der Kunde Änderungen
 
 ### Entscheidungen:
 Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, soll das Logo weglassen werden?
-- 
 
 Frage - Wie lange soll das scanning interval sein - (das Zeit zwischen 2 sensor scans)
-- 
 
 Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates, Support, Hosting, Electricity Usage
-- 
 
-Aussage + Feedback - "Creation of Quotes"besprechen, falls der Kunde Änderungen machen will, ob er mit allem einverstanden ist usw.
-- 
+Aussage + Feedback - "Creation of Quotes" besprechen, falls der Kunde Änderungen machen will, ob er mit allem einverstanden ist usw.
 
 ### Notizen:
 
