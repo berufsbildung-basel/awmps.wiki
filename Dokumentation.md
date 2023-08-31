@@ -31,6 +31,8 @@
 
 - Temperatur
 
+# Sensoren Scanning Intervall: 10s
+
 ### Zusätzliche Funktionalität:
 
 - Telefon-Benachrichtigungen
