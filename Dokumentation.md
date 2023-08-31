@@ -31,7 +31,14 @@
 
 - Temperatur
 
-# Sensoren Scanning Intervall: 10s
+### Sensoren 
+- _Scanning Intervall: 10s_
+
+- [Sonnenlicht](https://www.adafruit.com/product/1980)
+
+- [Bodenfeuchtigkeit](https://www.adafruit.com/product/4026)
+
+- [Temperatur und Luftfeuchtigkeit](https://www.distrelec.ch/en/humidity-and-temperature-sensor-elektronik-eeh210/p/30073044?trackQuery=cat-DNAV_PL_01030806&pos=5&origPos=5&origPageSize=50&track=true)
 
 ### Zusätzliche Funktionalität:
 
