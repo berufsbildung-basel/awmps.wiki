@@ -492,6 +492,8 @@ Frage - Wie lange soll das scanning interval sein - (das Zeit zwischen 2 sensor 
 
 Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates, Support, Hosting, Electricity Usage
 
+Aussage + Feedback - "Creation of Quotes"besprechen, falls der Kunde Änderungen machen will, ob er mit allem einverstanden ist usw.
+
 ### Diskussionen:
 
 
@@ -500,12 +502,16 @@ Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates,
 
 ### Entscheidungen:
 Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, soll das Logo weglassen werden?
-
-Antwort - 
+- 
 
 Frage - Wie lange soll das scanning interval sein - (das Zeit zwischen 2 sensor scans)
+- 
 
-Antwort - 
+Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates, Support, Hosting, Electricity Usage
+- 
+
+Aussage + Feedback - "Creation of Quotes"besprechen, falls der Kunde Änderungen machen will, ob er mit allem einverstanden ist usw.
+- 
 
 ### Notizen:
 
