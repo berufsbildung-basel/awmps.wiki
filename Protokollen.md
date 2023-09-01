@@ -503,11 +503,19 @@ Aussage + Feedback - "Creation of Quotes"besprechen, falls der Kunde Änderungen
 ### Entscheidungen:
 Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, soll das Logo weglassen werden?
 
+Antwort - Wir sollen dem Kunden die Dimensionen für das Logo schicken und der Kunde wird uns dann das Logo für diese Dimensionen zur Verfügung stellen
+
 Frage - Wie lange soll das scanning interval sein - (das Zeit zwischen 2 sensor scans)
 
-Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates, Support, Hosting, Electricity Usage
+Antwort - 10 Sekunden
+
+Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates, Support, Hosting, Strom Benutzung
+
+Antwort - Kein Hosting und Strom, unter Updates versteht man Bug Fixes und Support. 1 Jahr gratis und dann Preis ist 50 CHF pro Monat
 
 Aussage + Feedback - "Creation of Quotes" besprechen, falls der Kunde Änderungen machen will, ob er mit allem einverstanden ist usw.
+
+- Add both servers, Raspberry Pi 4 Computer Modell B, Intel NUC Server, Soil Temperature Sensor, Weather Protected Enclosure, Power and Network cables, unit instead of price, include VAT prices into list, add discount, 1 instead of 22 sensors for light and humidity + temperature stuff.
 
 ### Notizen:
 
