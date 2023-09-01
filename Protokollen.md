@@ -492,13 +492,25 @@ Frage - Wie lange soll das scanning interval sein - (das Zeit zwischen 2 sensor 
 
 Aussage - Betriebskosten besprechen: Unter Betriebskosten verstehen wir Updates, Support, Hosting, Electricity Usage
 
-Aussage + Feedback - "Creation of Quotes"besprechen, falls der Kunde Änderungen machen will, ob er mit allem einverstanden ist usw.
+Aussage + Feedback - "Creation of Quotes" besprechen, falls der Kunde Änderungen machen will, ob er mit allem einverstanden ist usw.
 
 ### Diskussionen:
+Wir haben das Kunde gefragt ob er uns einen Logo zur verfügung stellen soll und hat uns gesagt das er von uns die Dimensionen braucht und erst danach wird er uns das Logo schicken.
 
+Das scanning interval haben wir geklärt. Es wird 10s sein.
+
+Wir haben die Betriebskosten auf 50 CHF gesetzt
+
+Die Creation of Quotes haben wir besprochen und Notizen gemacht
 
 ### Aktionspunkte:
+- Die Creation of Quotes verbessern
 
+- E-Mail zum Kunde schicken
+
+- Feedback verbessern und Kunde nochmals schicken
+
+- Logo Dimensionen schicken
 
 ### Entscheidungen:
 Frage - Werden wir ein Logo von Ihrer Seite bekommen - falls nicht, soll das Logo weglassen werden?
@@ -515,7 +527,7 @@ Antwort - Kein Hosting und Strom, unter Updates versteht man Bug Fixes und Suppo
 
 Aussage + Feedback - "Creation of Quotes" besprechen, falls der Kunde Änderungen machen will, ob er mit allem einverstanden ist usw.
 
-- Add both servers, Raspberry Pi 4 Computer Modell B, Intel NUC Server, Soil Temperature Sensor, Weather Protected Enclosure, Power and Network cables, unit instead of price, include VAT prices into list, add discount, 1 instead of 22 sensors for light and humidity + temperature stuff.
+Antwort - Add both servers, Raspberry Pi 4 Computer Modell B, Intel NUC Server, Soil Temperature Sensor, Weather Protected Enclosure, Power and Network cables, unit instead of price, include VAT prices into list, add discount, 1 instead of 22 sensors for light and humidity + temperature stuff.
 
 ### Notizen:
 
