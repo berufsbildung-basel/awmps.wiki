@@ -52,11 +52,11 @@
 
 - [Raspberry Pi (Server 1)](https://www.berrybase.ch/raspberry-pi-4-computer-modell-b-4gb-ram?sPartner=g_shopping_ch&gclid=Cj0KCQjw9MCnBhCYARIsAB1WQVXVFeJKCYunmm997RzmuhEOGUgDork0mo_YrTnRHMCCIrOQ29AbYW8aAqMrEALw_wcB)
 
-- Intel NUC
+- [Intel NUC](https://www.digitec.ch/en/s1/product/intel-nuc-13-pro-kit-nuc13anhi7-core-i7-1360p-barebones-24945540?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAuLTXwco_77BYSNdArCiNKXzHKT-AvZjWUw4D8MWDjpActxEnNKZaoaAmD4EALw_wcB&gclsrc=aw.ds)
 
-- Memory (RAM)
+- [Memory (RAM)](https://www.digitec.ch/de/s1/product/crucial-laptop-memory-1-x-16gb-3200-mhz-ddr4-ram-so-dimm-ram-13913198?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAvDCQ8x2eZOQ1yG0LOFUT8JlFrKfqhW-A0ZOvcqcQ7f1RN_vLonC6oaArrlEALw_wcB&gclsrc=aw.ds)
 
-- SSD
+- [SSD](https://www.brack.ch/wd-black-ssd-sn770-m-2-nvme-2000-gb-1323943?utm_source=google&utm_medium=cpc&utm_campaign=%21cc-pssh%21l-d%21e-g%21t-pla%21k1-it%21z-it_multimedia_channable&utm_term=&adgroup_id=161560923588&ad_type=pla&prod_id=1323943&campaign_id=9422718872&gclid=Cj0KCQjwgNanBhDUARIsAAeIcAuTxB5r3JegpYzU6qhMc226CEQaQS5bpyO-CyREicpzGbz1YkdOZeYaAipWEALw_wcB&hc_fcv=ZPWRTQKYAtRlHR5N~NDKFHHM5IF72vk0Izzzzzzzz~NDKFHFs18hkhCE4lzzzzzzzz)
 
 - [Weather Protected Box Big](https://www.digitec.ch/de/s1/product/max-hauri-safety-box-kabelbox-20669620?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAsbegh8btXWb9QIcF1F1iCT5nLFsNhuQcK1udw8UqobNP0unvMuRYQaAtbzEALw_wcB&gclsrc=aw.ds)
 
