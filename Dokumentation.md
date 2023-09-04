@@ -62,11 +62,11 @@
 
 - [LAN Cable (outside usage)](https://www.digitec.ch/de/s1/product/goobay-netzwerkkabel-uutp-cat6-10-m-netzwerkkabel-13114779)
 
-- Extension Cable
+- [Extension Cable](https://www.microspot.ch/de/haushalt-k%C3%BCche/haustechnik-stromversorgung/stromkabel-adapter-steckerleisten--c683000/furber-power-verl%C3%A4ngerungskabel-ch-typ-j-ch-typ-j-10-m-schwarz--p0001647183?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAs99tUhsBgGqai6eKr-agcK7kGU4bOk94PVIp3Q4x_1dUB7EwpGqB4aAi8EEALw_wcB&gclsrc=aw.ds)
 
-- USB C Charging Brick
+- [USB C Charging Brick](https://www.apfelkiste.ch/samsung-usb-c-super-fast-charging-schnell-ladegerat-schwarz.html)
 
-- USB C Charging Cable
+- [USB C Charging Cable](https://www.apfelkiste.ch/samsung-usb-c-auf-usb-c-verbindungskabel-ladekabel-1m-ep-dn975bbegww-schwarz.html?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAu9VrmilzECikn-9patv1mup1RFYndhEPR5atMVBN5uWlOV_MVdLlcaAgkuEALw_wcB)
 
 - Water Hose (20mm width)
 
