@@ -31,7 +31,7 @@
 
 - Temperatur
 
-### Sensoren 
+### Links 
 - _Scanning Intervall: 10s_
 
 - [Sonnenlicht](https://www.adafruit.com/product/1980)
