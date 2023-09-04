@@ -58,7 +58,7 @@
 
 - SSD
 
-- Weather Protected Enclosure
+- [Weather Protected Box Big](https://www.digitec.ch/de/s1/product/max-hauri-safety-box-kabelbox-20669620?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAsbegh8btXWb9QIcF1F1iCT5nLFsNhuQcK1udw8UqobNP0unvMuRYQaAtbzEALw_wcB&gclsrc=aw.ds)
 
 - [LAN Cable (outside usage)](https://www.digitec.ch/de/s1/product/goobay-netzwerkkabel-uutp-cat6-10-m-netzwerkkabel-13114779)
 
