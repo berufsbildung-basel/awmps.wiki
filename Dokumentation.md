@@ -54,6 +54,10 @@
 
 - Intel NUC
 
+- Memory (RAM)
+
+- SSD
+
 - Weather Protected Enclosure
 
 - [LAN Cable (outside usage)](https://www.digitec.ch/de/s1/product/goobay-netzwerkkabel-uutp-cat6-10-m-netzwerkkabel-13114779)
