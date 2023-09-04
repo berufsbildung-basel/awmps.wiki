@@ -50,7 +50,25 @@
 
 - [Microcontroller Raspberry Pi Pico](https://www.pi-shop.ch/raspberry-pi-pico?src=raspberrypi)
 
+- [Raspberry Pi (Server 1)](https://www.berrybase.ch/raspberry-pi-4-computer-modell-b-4gb-ram?sPartner=g_shopping_ch&gclid=Cj0KCQjw9MCnBhCYARIsAB1WQVXVFeJKCYunmm997RzmuhEOGUgDork0mo_YrTnRHMCCIrOQ29AbYW8aAqMrEALw_wcB)
+
+- Intel NUC
+
+- Weather Protected Enclosure
+
 - [LAN Cable (outside usage)](https://www.digitec.ch/de/s1/product/goobay-netzwerkkabel-uutp-cat6-10-m-netzwerkkabel-13114779)
+
+- Extension Cable
+
+- USB C Charging Brick
+
+- USB C Charging Cable
+
+- Water Hose (20mm width)
+
+- Valve
+
+- Connector
 
 ***
 
