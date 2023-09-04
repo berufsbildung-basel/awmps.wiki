@@ -18,6 +18,10 @@
 
 - Rollen hinzufügen, bearbeiten und löschen
 
+### Zusätzliche Funktionalität:
+
+- Telefon-Benachrichtigungen
+
 ### Parameter, die gemessen werden müssen:
 - Sonnenlicht
 
@@ -47,10 +51,6 @@
 - [Microcontroller Raspberry Pi Pico](https://www.pi-shop.ch/raspberry-pi-pico?src=raspberrypi)
 
 - [LAN Cable (outside usage)](https://www.digitec.ch/de/s1/product/goobay-netzwerkkabel-uutp-cat6-10-m-netzwerkkabel-13114779)
-
-### Zusätzliche Funktionalität:
-
-- Telefon-Benachrichtigungen
 
 ***
 
