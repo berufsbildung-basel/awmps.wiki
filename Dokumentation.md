@@ -44,7 +44,7 @@
 
 - [Bodentemperatur](https://www.digikey.ch/de/products/detail/analog-devices-inc.-maxim-integrated/DS18B20%2B/956983?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Supplier_Maxim%20Integrated%20%28ADI%29_8022_Co-op&utm_term=&productid=956983&gclid=Cj0KCQjw9MCnBhCYARIsAB1WQVUjVWliZQv0tYgVHXOf7W2PLwQaQlmMLR9Z12GpissaQOXuBxL3JlgaAjtSEALw_wcB)
 
-- [LAN Cable (outside usage)](https://www.brack.ch/delock-patchkabel-outdoor-cat-6a-1338465)
+- [LAN Cable (outside usage)](https://www.digitec.ch/de/s1/product/goobay-netzwerkkabel-uutp-cat6-10-m-netzwerkkabel-13114779)
 
 ### Zusätzliche Funktionalität:
 
