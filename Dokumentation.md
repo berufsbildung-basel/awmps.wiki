@@ -50,9 +50,9 @@
 
 - [Microcontroller Raspberry Pi Pico](https://www.pi-shop.ch/raspberry-pi-pico?src=raspberrypi)
 
-- [Raspberry Pi (Server 1)](https://www.berrybase.ch/raspberry-pi-4-computer-modell-b-4gb-ram?sPartner=g_shopping_ch&gclid=Cj0KCQjw9MCnBhCYARIsAB1WQVXVFeJKCYunmm997RzmuhEOGUgDork0mo_YrTnRHMCCIrOQ29AbYW8aAqMrEALw_wcB)
+- [Raspberry Pi Kit (Server 1)](https://www.pi-shop.ch/raspberry-pi-4-starter-kit-pi-4-8gb)
 
-- [Intel NUC](https://www.digitec.ch/en/s1/product/intel-nuc-13-pro-kit-nuc13anhi7-core-i7-1360p-barebones-24945540?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAuLTXwco_77BYSNdArCiNKXzHKT-AvZjWUw4D8MWDjpActxEnNKZaoaAmD4EALw_wcB&gclsrc=aw.ds)
+- [Intel NUC (Server 2)](https://www.digitec.ch/en/s1/product/intel-nuc-13-pro-kit-nuc13anhi7-core-i7-1360p-barebones-24945540?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAuLTXwco_77BYSNdArCiNKXzHKT-AvZjWUw4D8MWDjpActxEnNKZaoaAmD4EALw_wcB&gclsrc=aw.ds)
 
 - [Memory (RAM)](https://www.digitec.ch/de/s1/product/crucial-laptop-memory-1-x-16gb-3200-mhz-ddr4-ram-so-dimm-ram-13913198?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAvDCQ8x2eZOQ1yG0LOFUT8JlFrKfqhW-A0ZOvcqcQ7f1RN_vLonC6oaArrlEALw_wcB&gclsrc=aw.ds)
 
@@ -63,10 +63,6 @@
 - [LAN Cable (outside usage)](https://www.digitec.ch/de/s1/product/goobay-netzwerkkabel-uutp-cat6-10-m-netzwerkkabel-13114779)
 
 - [Extension Cable](https://www.microspot.ch/de/haushalt-k%C3%BCche/haustechnik-stromversorgung/stromkabel-adapter-steckerleisten--c683000/furber-power-verl%C3%A4ngerungskabel-ch-typ-j-ch-typ-j-10-m-schwarz--p0001647183?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAs99tUhsBgGqai6eKr-agcK7kGU4bOk94PVIp3Q4x_1dUB7EwpGqB4aAi8EEALw_wcB&gclsrc=aw.ds)
-
-- [USB C Charging Brick](https://www.apfelkiste.ch/samsung-usb-c-super-fast-charging-schnell-ladegerat-schwarz.html)
-
-- [USB C Charging Cable](https://www.apfelkiste.ch/samsung-usb-c-auf-usb-c-verbindungskabel-ladekabel-1m-ep-dn975bbegww-schwarz.html?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAu9VrmilzECikn-9patv1mup1RFYndhEPR5atMVBN5uWlOV_MVdLlcaAgkuEALw_wcB)
 
 - Water Hose (20mm width)
 
