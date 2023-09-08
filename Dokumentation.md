@@ -60,6 +60,8 @@
 
 - [Extension Cable](https://www.microspot.ch/de/haushalt-k%C3%BCche/haustechnik-stromversorgung/stromkabel-adapter-steckerleisten--c683000/furber-power-verl%C3%A4ngerungskabel-ch-typ-j-ch-typ-j-10-m-schwarz--p0001647183?gclid=Cj0KCQjwgNanBhDUARIsAAeIcAs99tUhsBgGqai6eKr-agcK7kGU4bOk94PVIp3Q4x_1dUB7EwpGqB4aAi8EEALw_wcB&gclsrc=aw.ds)
 
+- [4-pin JST-PH male header cable](https://www.digikey.ch/de/products/detail/adafruit-industries-llc/3955/9745250)
+
 - Water Hose (20mm width)
 
 - Valve
