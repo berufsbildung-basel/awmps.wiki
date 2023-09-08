@@ -68,6 +68,10 @@
 
 - Connector
 
+### Logo
+![AWMPS_Logo](https://github.com/berufsbildung-basel/awmps/assets/132879041/0cfd8799-e187-4dc0-ad4e-447177c01405)
+
+
 ***
 
 ![tcq_triangle](https://user-images.githubusercontent.com/132879041/237062457-2937b0e9-c2a1-4a6d-9896-d539c74f97b0.png)
