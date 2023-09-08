@@ -40,7 +40,7 @@
 
 - [Sonnenlicht](https://www.adafruit.com/product/1980) US - [Sonnenlicht](https://www.kiwi-electronics.com/en/adafruit-tsl2591-high-dynamic-range-digital-light-sensor-stemma-qt-1636?country=&gclid=CjwKCAjwjOunBhB4EiwA94JWsBApv8At0AWUUTN5lurLzM-UawrvYr3E20ERqyw57E7ffORgqTgilRoCwEEQAvD_BwE) - NL
 
-- [Bodenfeuchtigkeit](https://www.adafruit.com/product/4026) US - [Bodenfeuchtigkeit](https://www.kiwi-electronics.com/en/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor-10395?country=switzerland) - NL
+- [Bodenfeuchtigkeit](https://www.adafruit.com/product/4026) US - [Bodenfeuchtigkeit](https://www.kiwi-electronics.com/en/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor-10395?country=switzerland) - NL - [Bodenfeuchtigkeit](https://www.digikey.ch/de/products/detail/adafruit-industries-llc/4026/9745252?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_Medium%20ROAS&utm_term=&productid=9745252&gclid=CjwKCAjwjOunBhB4EiwA94JWsPttwscsOaYYl4QYYVaoVEvVJ7Nsb2tmBU826RNRxqQ-c2EQx0g_aBoCLNcQAvD_BwE)
 
 - [Temperatur und Luftfeuchtigkeit](https://www.distrelec.ch/en/humidity-and-temperature-sensor-elektronik-eeh210/p/30073044?trackQuery=cat-DNAV_PL_01030806&pos=5&origPos=5&origPageSize=50&track=true)
 
