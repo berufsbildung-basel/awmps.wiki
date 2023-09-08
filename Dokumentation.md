@@ -38,13 +38,13 @@
 ### Links 
 - _Scanning Intervall: 10s_
 
-- [Sonnenlicht](https://www.adafruit.com/product/1980)
+- [Sonnenlicht](https://www.adafruit.com/product/1980) - [Sonnenlicht](https://www.kiwi-electronics.com/en/adafruit-tsl2591-high-dynamic-range-digital-light-sensor-stemma-qt-1636?country=&gclid=CjwKCAjwjOunBhB4EiwA94JWsBApv8At0AWUUTN5lurLzM-UawrvYr3E20ERqyw57E7ffORgqTgilRoCwEEQAvD_BwE) - NL
 
-- [Bodenfeuchtigkeit](https://www.adafruit.com/product/4026)
+- [Bodenfeuchtigkeit](https://www.adafruit.com/product/4026) US - [Bodenfeuchtigkeit](https://www.kiwi-electronics.com/en/adafruit-stemma-soil-sensor-i2c-capacitive-moisture-sensor-10395?country=switzerland) - NL
 
 - [Temperatur und Luftfeuchtigkeit](https://www.distrelec.ch/en/humidity-and-temperature-sensor-elektronik-eeh210/p/30073044?trackQuery=cat-DNAV_PL_01030806&pos=5&origPos=5&origPageSize=50&track=true)
 
-- [Bodentemperatur](https://www.digikey.ch/de/products/detail/analog-devices-inc.-maxim-integrated/DS18B20%2B/956983?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Supplier_Maxim%20Integrated%20%28ADI%29_8022_Co-op&utm_term=&productid=956983&gclid=Cj0KCQjw9MCnBhCYARIsAB1WQVUjVWliZQv0tYgVHXOf7W2PLwQaQlmMLR9Z12GpissaQOXuBxL3JlgaAjtSEALw_wcB)
+- [Bodentemperatur](https://www.digikey.ch/de/products/detail/analog-devices-inc.-maxim-integrated/DS18B20%2B/956983?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Supplier_Maxim%20Integrated%20%28ADI%29_8022_Co-op&utm_term=&productid=956983&gclid=Cj0KCQjw9MCnBhCYARIsAB1WQVUjVWliZQv0tYgVHXOf7W2PLwQaQlmMLR9Z12GpissaQOXuBxL3JlgaAjtSEALw_wcB) - [Bodentemperatur](https://www.kiwi-electronics.com/en/waterproof-ds18b20-digital-temperature-sensor-plus-resistor-1-meter-553) - NL
 
 - [Fliess Tempo](https://www.pi-shop.ch/g1-2-water-flow-sensor)
 
