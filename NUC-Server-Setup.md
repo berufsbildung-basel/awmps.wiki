@@ -3,7 +3,7 @@ This Documentation should help to replicate a 1 on 1 dopy of the servers
 **NUC Server**
 
 # **Debian Installation**
-
+### OS
 1. select language: English
 ![IMG_4863](https://github.com/berufsbildung-basel/awmps/assets/132879006/ee3b010e-ac87-4bf4-ac1a-20c222667de0)
 
