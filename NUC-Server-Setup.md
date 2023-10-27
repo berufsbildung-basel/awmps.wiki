@@ -44,7 +44,7 @@ amps
     3. Finish partitioning and write change to disk
     4. Write the changes to disk? ——> yes
 
-# **add Users to sudoers: **
+# **add Users to sudoers:**
 
 # **Postgresql**
 ### Installation:
