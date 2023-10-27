@@ -3,7 +3,7 @@ This Documentation should help to replicate a 1 on 1 dopy of the servers
 **NUC Server**
 
 # **Debian Installation**
-### OS
+
 1. select language: English
 ![IMG_4863](https://github.com/berufsbildung-basel/awmps/assets/132879006/ee3b010e-ac87-4bf4-ac1a-20c222667de0)
 
@@ -43,3 +43,35 @@ amps
 
     3. Finish partitioning and write change to disk
     4. Write the changes to disk? ——> yes
+
+# **add Users to sudoers**
+
+# **Postgresql**
+### Installation:
+1. “sudo apt update”
+2. sudo apt install postgresql postgresql-contrib 
+3. Press Y if it asks for confirmation
+
+# **InfluxDB**
+### Installation:
+1. "sudo apt update"
+2. Install InfluxDB: “ sudo apt-get update && sudo apt-get install influxdb “
+3. To start InfluxDB: “ sudo service influxdb start
+
+# **NodeJS**
+### Installation:
+1. “ sudo apt update” 
+2. “ sudo apt upgrade”
+3. “ sudo apt install nodejs ”
+4. “ node -v” to make sure its installed
+
+# **Nginx**
+### Installation:
+1. “ sudo apt update ”
+2. “ sudo apt install nginx ”
+
+# **desable root login from ssh**
+1. Open the SSH configuration file: “ sudo nano /etc/ssh/sshd_config ”
+2. Search for “PermitRootLogin yes” and change “yes” to “no”
+3. Save and exit “ :wq “
+
