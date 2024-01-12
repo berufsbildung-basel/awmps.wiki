@@ -17,11 +17,11 @@ Dominique Jäggi **|** Clelia Meneghin **|** Tristan Thomas **|** Sino Kholkhoja
 
 ### Rollen:
 
-|  | Woche 1 | Woche 2 | Woche 3 |
-| --- | --- | --- | --- |
-| Project Manager | Sino | Martin | Tristan |
-| Requirements Engineering Manager | Tristan | Sino | Martin |
-| Protocol | Martin | Tristan | Sino |
+|  | Wer |
+| --- | --- |
+| Project Manager | Sino |
+| Requirements Engineering Manager | Tristan |
+| Protocol | Martin |
 
 ### Projektaufteilung:
 
